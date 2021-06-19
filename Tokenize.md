@@ -8,7 +8,7 @@ LaoNLP support
 
 **Example**
 ```python
-from laonlp.tokenize import word_tokenize`
+from laonlp.tokenize import word_tokenize
 txt= ""
 print(word_tokenize("ພາສາລາວໃນປັດຈຸບັນ.")) # ['ພາສາລາວ', 'ໃນ', 'ປັດຈຸບັນ', '.']
 ```
