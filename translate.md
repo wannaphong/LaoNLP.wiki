@@ -2,7 +2,7 @@
 
 Now, LaoNLP supports word dictionary only.
 
-- `word_dictionary(word: str, src: str, tarng: str, name: str = "mopt_laos")`
+- `word_dictionary(word: str, src: str, target: str, name: str = "mopt_laos")`
 
 We use word dictionary from Ministry of Posts and Telecommunications (MOPT), Laos
 
