@@ -12,6 +12,6 @@ Thank you data source from https://github.com/google/language-resources/
 ```python
 from laonlp.translate import word_dictionary
 
-print(word_dictionary("zoo", "eng", "lao")) # ສວນສັດ
-print(word_dictionary("ສວນສັດ", "lao", "eng")) # zoo
+print(word_dictionary("zoo", "eng", "lao")) # ['ສວນສັດ']
+print(word_dictionary("ສວນສັດ", "lao", "eng")) # ['zoo']
 ```
