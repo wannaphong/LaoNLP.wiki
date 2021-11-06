@@ -9,8 +9,7 @@ We use Lao corpus from https://github.com/FoVNull/SeqLabeling. You can get train
 ```python
 pos_tag(
     words: List[str],
-    engine: str = "perceptron",
-    corpus: str = "kashgari"
+    engine: str = "perceptron"
 )
 ```
 
