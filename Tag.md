@@ -4,14 +4,20 @@ LaoNLP support
 
 ## Part-Of-Speech
 
-We use Lao corpus from https://github.com/FoVNull/SeqLabeling. You can get train notebook from https://github.com/wannaphong/LaoNLP-Notebook.
-
 ```python
 pos_tag(
     words: List[str],
-    engine: str = "perceptron"
+    engine: str = "perceptron",
+    corpus: str = "SeqLabeling"
 )
 ```
+
+We support Lao corpus:
+
+- ```SeqLabeling```: corpus from https://github.com/FoVNull/SeqLabeling
+- ```yunshan_cup_2020```: corpus from https://github.com/GKLMIP/Yunshan-Cup-2020
+
+You can get train notebook from https://github.com/wannaphong/LaoNLP-Notebook.
 
 **Example**
 
