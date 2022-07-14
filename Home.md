@@ -6,3 +6,4 @@ API Docs: https://github.wannaphong.com/LaoNLP/
 - [Transliterate](https://github.com/wannaphong/LaoNLP/wiki/transliterate)
 - [Translate](https://github.com/wannaphong/LaoNLP/wiki/translate)
 - [Tag](https://github.com/wannaphong/LaoNLP/wiki/tag)
+- [Word Vector](https://github.com/wannaphong/LaoNLP/wiki/Word-Vector)
